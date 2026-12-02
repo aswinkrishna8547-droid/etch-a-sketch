@@ -1,0 +1,14 @@
+.container{
+    height: 800px;
+    width:640px;
+    display: flex;
+    flex-wrap: wrap;
+    border: 3px solid black;
+}
+.divs-class{
+    width: 16px;
+    height:16px;
+    border:1px solid white;
+    box-sizing: border-box;
+    background-color: blue;
+}
